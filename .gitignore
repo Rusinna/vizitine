@@ -1,0 +1,26 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Play Store medziaga (ne kodas)
+/play-store/
+
+# Gradle build aplankai visuose moduliuose
+build/
+.kotlin/
+# Pasirasyti release paketai
+/app/release/
+*.aab
+*.apk

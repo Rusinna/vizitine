@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rusnė CV</string>
+
+    <string name="name_first" translatable="false">RUSNĖ</string>
+    <string name="name_last" translatable="false">STANKEVIČIŪTĖ</string>
+    <string name="email_address" translatable="false">www.rusnstan@gmail.com</string>
+    <string name="linkedin_url" translatable="false">https://www.linkedin.com/in/rusn%C4%97-stankevi%C4%8Di%C5%ABt%C4%97-946b90261/</string>
+
+    <string name="lang_code">EN</string>
+    <string name="lang_switch">Switch language to Lithuanian</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="added_by_you">Added by you</string>
+    <string name="required_field">Required field</string>
+
+    <string name="spec_1">Programmer</string>
+    <string name="spec_2">Game developer</string>
+    <string name="hero_desc">I develop games, Android apps and web projects – from the idea and design to a working result.</string>
+    <string name="profile_photo">Profile photo</string>
+    <string name="take_photo">Take a new photo</string>
+    <string name="pick_photo">Choose a photo from gallery</string>
+    <string name="camera_unavailable">No camera app found</string>
+    <string name="btn_cv">CV</string>
+    <string name="btn_portfolio">Portfolio</string>
+    <string name="btn_contact">Contact me</string>
+    <string name="linkedin">LinkedIn</string>
+    <string name="about_title">About me</string>
+    <string name="about_text">I\'m Rusnė Stankevičiūtė, a programmer and Multimedia and Computer Design student at VILNIUS TECH. I build games with Unity (C#), Android apps with Kotlin and Jetpack Compose, and web projects with React and PHP.\n\nI\'m interested in the whole game development process – from the initial concept and script to building 2D and 3D environments and game mechanics.\n\nMy path includes both solo and team projects. Teamwork taught me to value every member\'s contribution and the importance of collaboration, while solo projects taught me to take ownership of the whole process – from an idea to a working result.</string>
+
+    <string name="cv_title">Curriculum vitae</string>
+    <string name="cv_education">Education</string>
+    <string name="cv_experience">Projects and experience</string>
+    <string name="cv_skills">Skills</string>
+    <string name="cv_languages">Languages</string>
+    <string name="cv_edu_1_title">VILNIUS TECH</string>
+    <string name="cv_edu_1_sub">Multimedia and Computer Design, bachelor studies</string>
+    <string name="cv_exp_web_title">Interactive portfolio website</string>
+    <string name="cv_exp_web_sub">Figma design · React development</string>
+    <string name="cv_exp_web_desc">Designed in Figma for desktop and mobile, then built in React with a WebGL shader background, a playable mini game, a horizontal-scroll gallery and responsive layouts for all screen sizes.</string>
+    <string name="cv_exp_motion_title">Motion and 3D work</string>
+    <string name="cv_exp_motion_sub" translatable="false">After Effects · Maya · DeepMotion</string>
+    <string name="cv_exp_motion_desc">A mobile device loading-screen animation and cathedral model animations in After Effects. Character animation with Mixamo, DeepMotion and Maya.</string>
+    <string name="cv_exp_1_title">Keeper — 3D puzzle game</string>
+    <string name="cv_exp_1_sub">Team project · programming, 3D object modeling</string>
+    <string name="cv_exp_2_title">Dark Labyrinth — 3D first-person game</string>
+    <string name="cv_exp_2_sub">Solo project · programming, design</string>
+    <string name="cv_exp_3_title">2D platformer</string>
+    <string name="cv_exp_3_sub">Solo project · concept, mechanics, level design, programming</string>
+    <string name="cv_skill_design_tools" translatable="false">Photoshop, Illustrator, InDesign, Figma, Canva, AutoCAD</string>
+    <string name="cv_skill_3d_tools" translatable="false">Blender, Maya, DeepMotion, Unity (C#)</string>
+    <string name="cv_skill_web_tools" translatable="false">React, JavaScript, HTML/CSS, Bootstrap, WebGL, PHP, MySQL/MariaDB</string>
+    <string name="cv_skill_mobile_tools" translatable="false">Kotlin, Jetpack Compose, Android Studio</string>
+    <string name="cv_skill_design">Design and graphics</string>
+    <string name="cv_skill_motion">Motion, video and audio</string>
+    <string name="cv_skill_motion_tools">After Effects (expressions, JavaScript scripting), Premiere Pro, Audition</string>
+    <string name="cv_skill_3d">3D and games</string>
+    <string name="cv_skill_web">Web</string>
+    <string name="cv_skill_mobile">Mobile apps</string>
+    <string name="cv_lang_lt">Lithuanian</string>
+    <string name="cv_lang_en">English</string>
+    <string name="cv_lang_en_level">Professional working proficiency</string>
+
+    <string name="add">Add</string>
+    <string name="cv_add_education">Add education</string>
+    <string name="cv_add_experience">Add experience</string>
+    <string name="cv_add_skill">Add skill</string>
+    <string name="cv_add_language">Add language</string>
+    <string name="field_institution">Institution</string>
+    <string name="field_programme">Study programme / degree</string>
+    <string name="field_position">Position or project</string>
+    <string name="field_organisation">Organisation / role</string>
+    <string name="field_skill">Skill or area</string>
+    <string name="field_tools">Tools and details</string>
+    <string name="field_tools_hint">e.g. Blender, Maya, Unity</string>
+    <string name="field_language">Language</string>
+    <string name="field_level">Level</string>
+    <string name="form_period">Period</string>
+    <string name="field_from">From</string>
+    <string name="field_to">To</string>
+    <string name="field_to_hint">Leave empty if ongoing</string>
+    <string name="present">present</string>
+    <string name="level_basic">Basic</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+    <string name="level_native">Native</string>
+
+    <string name="field_title">Title</string>
+    <string name="field_description">Description</string>
+    <string name="field_year">Year</string>
+    <string name="field_genre">Genre</string>
+
+    <string name="portfolio_title">Projects</string>
+    <string name="portfolio_add">Add project</string>
+    <string name="label_genre">Genre</string>
+    <string name="label_year">Year</string>
+    <string name="label_levels">Levels</string>
+    <string name="gallery">Gallery</string>
+    <string name="level_n">Level %1$d</string>
+    <string name="image_loading">Loading image…</string>
+    <string name="image_error">Could not load the image</string>
+    <string name="retry">Try again</string>
+    <string name="no_image">No image</string>
+    <string name="project_delete">Delete project</string>
+
+    <string name="genre_platformer">Platformer</string>
+    <string name="genre_puzzle">Puzzle</string>
+    <string name="p1_title">2D Platformer</string>
+    <string name="p1_desc">A two-level 2D platformer, developed independently.</string>
+    <string name="p1_full">I independently developed a two-level 2D platformer. I worked on the game concept, mechanics, level design and programming logic.\n\nFor the visuals I mostly used sprites from publicly available sources and created some of them myself.\n\nThis project gave me a deeper understanding of shaping the player experience, applying physics principles and balancing levels.</string>
+    <string name="p2_title">Dark Labyrinth</string>
+    <string name="p2_desc">A two-level first-person 3D game set in a dark labyrinth with limited visibility.</string>
+    <string name="p2_full">“Dark Labyrinth” is a two-level first-person 3D game set in a dark labyrinth with limited visibility. The player has to escape the labyrinth while being hunted by a monster – the Crawler.\n\nI developed the game independently. I programmed the core game systems: player movement, labyrinth logic, the collision system and game state management. I modeled the player\'s hand myself; the other 3D models come from the Unity Asset Store.\n\nI integrated Unity NavMesh components so the Crawler can navigate the labyrinth and track down the player.</string>
+    <string name="p3_title">Keeper</string>
+    <string name="p3_desc">A three-level 3D puzzle game set in an underground seed vault in 2035.</string>
+    <string name="p3_full">“Keeper” is a three-level 3D puzzle game set in 2035 in an underground capsule. The player controls Keep, a robot whose mission is to stop the AI Aura and save precious plant seeds. The game is story-driven.\n\nIn the team, I was responsible for programming – I programmed the entire game. I also modeled the 3D objects shown in the gallery; the other models were made by my teammates.</string>
+
+    <string name="contact_title">Contact me</string>
+    <string name="contact_intro">I\'m a programmer interested in game, mobile app and web development, looking for an internship or a job in these fields. If you have an offer or a question, drop me a message – I\'ll get back to you.</string>
+    <string name="contact_name">Your name</string>
+    <string name="contact_email">Your email</string>
+    <string name="contact_question">Your question</string>
+    <string name="contact_send">Send</string>
+    <string name="contact_invalid_email">Enter a valid email address</string>
+    <string name="contact_subject">Question from the business card app – %1$s</string>
+    <string name="contact_body">%1$s\n\n—\nName: %2$s\nEmail: %3$s</string>
+    <string name="no_email_app">No email app found</string>
+
+    <string name="objects_3d">3D objects</string>
+    <string name="video_loading">Loading video…</string>
+    <string name="video_error">Could not load the video</string>
+
+    <string name="reset_photo">Restore original photo</string>
+    <string name="reset_photo_confirm">Replace the current photo with the original portfolio photo?</string>
+    <string name="restore">Restore</string>
+
+    <string name="edit">Edit</string>
+    <string name="delete_confirm_title">Delete?</string>
+    <string name="delete_cv_confirm">This CV entry will be deleted.</string>
+    <string name="delete_project_confirm">The project and the photos and videos added from your phone will be deleted.</string>
+
+    <string name="cv_edit">Edit CV entry</string>
+    <string name="project_new">New project</string>
+    <string name="project_edit">Edit project</string>
+    <string name="form_basic">Basic information</string>
+    <string name="form_description">Description</string>
+    <string name="form_cover">Cover image</string>
+    <string name="form_cover_hint">Shown on the portfolio card at its original proportions.</string>
+    <string name="form_video">Video</string>
+    <string name="form_video_hint">Plays without sound under the project title.</string>
+    <string name="form_gallery_hint">Each item is a separate page of the horizontally scrolling gallery.</string>
+    <string name="field_levels">Levels</string>
+    <string name="field_short_desc">Short description</string>
+    <string name="field_short_desc_hint">Shown on the portfolio card</string>
+    <string name="field_full_desc">Full description</string>
+    <string name="field_full_desc_hint">Separate paragraphs with an empty line</string>
+    <string name="field_caption">Caption</string>
+    <string name="field_caption_hint">e.g. Level 1</string>
+    <string name="import_failed">Could not add the file</string>
+    <string name="field_url">Link (https://…)</string>
+    <string name="pick_from_phone">From phone</string>
+    <string name="add_media">Add photos / videos</string>
+    <string name="add_link">Add link</string>
+    <string name="remove">Remove</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="media_image">Photo</string>
+    <string name="media_video">Video</string>
+    <string name="importing">Copying files…</string>
+    <string name="cv_exp_kadras_title">KADRAS — equipment rental platform</string>
+    <string name="cv_exp_kadras_sub">Team project · programming, database · PHP, MySQL</string>
+    <string name="cv_exp_kadras_desc">A photo and video equipment rental platform: catalog with filters and bundles, reservation calendar with automatic confirmation, two pickup options, reviews, and renter and owner accounts.</string>
+    <string name="cv_exp_camera_title">Akimirka</string>
+    <string name="cv_exp_camera_sub">Android app · Kotlin, Jetpack Compose, CameraX, ML Kit</string>
+    <string name="cv_exp_camera_desc">Taking photos with CameraX and a photo editor: drawing, text, frames, filters and face stickers (faces detected with ML Kit). Photo adjusting (rotate, crop, brightness, contrast, saturation), an in-app gallery, sharing to any app, Lithuanian and English.</string>
+    <string name="cv_exp_units_title">Unit converter</string>
+    <string name="cv_exp_units_sub">Android app · Kotlin, Jetpack Compose, Room, DataStore</string>
+    <string name="cv_exp_units_desc">8 categories, live ECB currency rates (Frankfurter API) cached for offline use, a history in a Room database with filters, settings in DataStore, Lithuanian and English. MVVM architecture and unit tests (JUnit).</string>
+    <string name="portfolio_games">Games</string>
+    <string name="portfolio_web">Web projects</string>
+    <string name="label_kind">Type</string>
+    <string name="label_team">Project</string>
+    <string name="label_role">Role</string>
+    <string name="label_tools">Tools</string>
+    <string name="team_solo">Solo</string>
+    <string name="team_team">Team</string>
+    <string name="role_prog_design">Programming, design</string>
+    <string name="role_keeper">Programming, 3D modeling</string>
+    <string name="role_kadras">Programming, database</string>
+    <string name="kind_web_platform">Web platform</string>
+    <string name="kadras_desc">A photo and video equipment rental platform.</string>
+    <string name="kadras_full">KADRAS is an online rental platform for photo and video equipment. Photographers, videographers and creative industry students can rent cameras, lenses, lighting and other gear, while owners can list their own equipment for rent.\n\nThe platform includes an equipment catalog with filters and bundle suggestions, a reservation calendar with automatic confirmation, two pickup options (a 24/7 locker or in person from the owner), reviews, and separate renter and owner accounts.\n\nIt is a Software Systems Engineering course project that we built as a team of two – from the project plan, requirements specification and Figma design to a working system, its testing and the user manual. In the team, I was responsible for programming and building the database.</string>
+    <string name="gal_home">Home</string>
+    <string name="gal_catalog">Catalog</string>
+    <string name="gal_bundles">Bundles</string>
+    <string name="gal_item">Equipment</string>
+    <string name="gal_calendar">Calendar</string>
+    <string name="gal_order">Order</string>
+    <string name="gal_renter">Renter</string>
+    <string name="gal_owner">Owner</string>
+    <string name="gal_new_item">New item</string>
+    <string name="gal_bookings">Bookings</string>
+    <string name="portfolio_apps">Apps</string>
+    <string name="kind_android_app">Android app</string>
+    <string name="cam_title">Akimirka</string>
+    <string name="cam_desc">An Android app for capturing a moment, giving it a creative touch and sharing it.</string>
+    <string name="cam_full">Akimirka (Lithuanian for “a moment”) is an Android app for capturing a moment and instantly giving it a creative touch – for a fun selfie, a greeting or a social media post. The whole journey, from the shot to sharing it, happens in one app. Photos are taken with CameraX, with a front or back camera and a self-timer.\n\nML Kit detects faces in the photo, so ears, a nose, eyes, a mustache or a flower crown are placed on the face automatically, and a face can also be blurred or pixelated. The editor supports finger drawing, text and greetings, frames and filters, with undo and redo.\n\nA photo can be rotated, mirrored, cropped to a chosen aspect ratio, and its brightness, contrast and saturation adjusted. Photos from the phone’s gallery can be edited too. Saved photos appear in the app’s own gallery, where they can be opened, edited, deleted or shared to any app. The app is available in Lithuanian and English.</string>
+    <string name="units_title">Unit Converter</string>
+    <string name="units_desc">An Android unit and currency converter with live ECB rates.</string>
+    <string name="units_full">Unit Converter is an Android app that converts length, weight, currency, temperature, area, volume, speed and data size.\n\nCurrency rates come from the European Central Bank via the Frankfurter API and are cached on the phone, so the converter also works offline. Conversions can be saved to a history (Room database), filtered by category and deleted.\n\nIn the settings you can choose the language (Lithuanian or English), a dark theme and the number of decimal places – they persist after the app is closed (DataStore). The app follows the MVVM architecture, and the conversion logic is covered by unit tests.</string>
+    <string name="gal_adjust">Adjusting</string>
+    <string name="gal_editor">Editor</string>
+    <string name="gal_photos">Gallery</string>
+    <string name="gal_converting">Converting</string>
+    <string name="gal_history">History</string>
+    <string name="gal_settings">Settings</string>
+</resources>
