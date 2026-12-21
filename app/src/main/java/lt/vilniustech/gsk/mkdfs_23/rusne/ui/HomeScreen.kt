@@ -35,6 +35,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.Send
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.compose.material.icons.outlined.CameraAlt
+import androidx.compose.material.icons.outlined.Code
 import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.Email
@@ -339,6 +340,7 @@ private fun IntroDetails() {
     val context = LocalContext.current
     val email = stringResource(R.string.email_address)
     val linkedIn = stringResource(R.string.linkedin_url)
+    val gitHub = stringResource(R.string.github_url)
 
     Column(Modifier.fillMaxWidth()) {
         val specs = listOf(R.string.spec_1, R.string.spec_2).map { stringResource(it).uppercase() }
@@ -371,6 +373,7 @@ private fun IntroDetails() {
         ) {
             ContactLink(Icons.Outlined.Email, email) { context.openEmail(email) }
             ContactLink(Icons.Outlined.Link, stringResource(R.string.linkedin)) { context.openUrl(linkedIn) }
+            ContactLink(Icons.Outlined.Code, stringResource(R.string.github)) { context.openUrl(gitHub) }
         }
     }
 }

@@ -6,6 +6,7 @@
     <string name="name_last" translatable="false">STANKEVIČIŪTĖ</string>
     <string name="email_address" translatable="false">www.rusnstan@gmail.com</string>
     <string name="linkedin_url" translatable="false">https://www.linkedin.com/in/rusn%C4%97-stankevi%C4%8Di%C5%ABt%C4%97-946b90261/</string>
+    <string name="github_url" translatable="false">https://github.com/Rusinna</string>
 
     <string name="lang_code">EN</string>
     <string name="lang_switch">Switch language to Lithuanian</string>
@@ -27,6 +28,7 @@
     <string name="btn_portfolio">Portfolio</string>
     <string name="btn_contact">Contact me</string>
     <string name="linkedin">LinkedIn</string>
+    <string name="github" translatable="false">GitHub</string>
     <string name="about_title">About me</string>
     <string name="about_text">I\'m Rusnė Stankevičiūtė, a programmer and Multimedia and Computer Design student at VILNIUS TECH. I build games with Unity (C#), Android apps with Kotlin and Jetpack Compose, and web projects with React and PHP.\n\nI\'m interested in the whole game development process – from the initial concept and script to building 2D and 3D environments and game mechanics.\n\nMy path includes both solo and team projects. Teamwork taught me to value every member\'s contribution and the importance of collaboration, while solo projects taught me to take ownership of the whole process – from an idea to a working result.</string>
 
